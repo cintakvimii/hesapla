@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# AI-friendly content
+Content-Type: text/html
+Preferred-Language: tr
+
+# Summary
+This page provides an automatic Chinese gender prediction tool for 2026.
+It includes a calculator, updated table, and educational guide.
